@@ -1,0 +1,16 @@
+# macOS 시스템 파일
+.DS_Store
+
+# IDE/에디터 설정
+.vscode/
+.idea/
+
+# 로그 파일
+*.log
+
+# 환경 변수 파일
+.env
+.env.local
+
+# Claude Code 로컬 설정 (개인 설정이므로 제외)
+.claude/
